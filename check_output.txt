@@ -1,0 +1,14 @@
+PC-3002 SUBLATTICE WGC INDEX AND COARSENESS PARTIAL RESULT VERIFIED
+flint_dps: 80
+bundle: solve_cpp_sha256=0233bb711b064516 shards=4 raw_bytes=504718 gz_bytes=149760 rows=16384
+shard_audit: sat_exact=1/8 (exp=512/4096) m6=(sat:485,z:-1.28,nc:1824,I1:224,maxI/c:6) m12=(sat:522,z:+0.47,nc:2564,I1:49,maxI/c:12) m18=(sat:482,z:-1.42,nc:2893,I1:23,maxI/c:18) m24=(sat:547,z:+1.65,nc:3134,I1:8,maxI/c:24)
+theorem1_snf: cases=4/4 PASS enlarged_det=4
+theorem2a_t4_su2: Z_2(det=16,tors=[2, 2, 2, 2],c=2,I_u=256) Z_3(det=9,tors=[3, 3],c=3,I_u=81) Z_4(det=4,tors=[2, 2],c=2,I_u=16) Z_6(det=1,tors=[],c=1,I_u=1)
+theorem2b_t6_su3: groups=17/17 max_c=7 max_I_untw=4096
+hrr_1606_08437_eq337_erratum: E8xE8_I=16 Spin32Z2_I=64 (claimed=256)
+theorem3_heterotic: T4/Z2_corr(I_R=16,I_univ=256,c=2,U1=0) T4/Z3(I_R=9,I_univ=81,c=3,U1=1) T6/Z7(I_R=7,I_univ=49,c=7,U1=4) T6/Z3(I_R=27,I_univ=729,c=3,U1=0) T6/Z4(I_R=16,I_univ=256,c=4,U1=4) T6/Z2xZ2(I_R=64,I_univ=4096,c=2,U1=12)
+theorem3_bieberbach: A2+A1^2(q=6,D5_I=6,D4_I=12,tors=[2, 6]) A4(q=5,D5_I=5,D4_I=5,tors=[5]) A3+A1(q=4,D5_I=4,D4_I=8,tors=[2, 4])
+theorem4_minkowski_cN: N1=[0.9999999999,1.0000000001] N2=[0.7853981633,0.7853981634] N4=[0.3084251375,0.3084251376] N8=[0.0158543442,0.0158543443] N16=[0.0000035908,0.0000035909]
+theorem4_R_box_G16: T6/Z7(I0=6):[67.8822,67.8823](R>49) T6/Z3(I0=26):[294.1564,294.1565](R>209) T6/Z2xZ2(I0=63):[712.7636,712.7637](R>505)
+tamper_tests: 12/12 PASSED
+privacy_and_hygiene: PASS (text_files=9, gz_files=4, 0 CRLF, 0 trailing ws, 0 draft markers, 0 private matches)
